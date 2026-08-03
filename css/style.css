@@ -72,12 +72,16 @@
 	transition: 2s;
 }
 
+#home .btn {
+    background: linear-gradient(145deg, #121214, #252628);
+    border: none;
+    border-radius: 30px;
+    height: 40px;
+    width: 150px;
+    box-shadow: 10px 10px 19px #1c1e22, -10px -10px 19px #262a2e;
+}
 #home .btn{
-	background: #CA6516;
-	border: none;
-	border-radius: 30px;
-	height: 40px;
-	width: 150px;
+	color: white;
 }
 
 .images img{
@@ -89,6 +93,9 @@
 	right: 10px;
 	bottom: 10px;
 	top: 40px;
+	border-radius: 6px;
+    background: linear-gradient(145deg, #1e2024, #23272b);
+    box-shadow: 10px 10px 19px #1c1e22, -10px -10px 19px #262a2e;
 
 }
 
@@ -534,10 +541,19 @@
 #contact .contact-row{
 	margin-top: 70px;
 }
-
-#contact .contact-icon  i{
-	font-size:36px;
-	color: #EC6516; 
+.col-md-3.contact-icon {
+    border-radius: 5px;
+    width: 18px !important;
+    height: 56px;
+    background: linear-gradient(145deg, #1a1a20, #252628);
+    /* box-shadow: 10px 10px 19px #1c1e22, -10px -10px 19px #1a1a20; */
+}
+#contact .contact-icon  i {
+    font-size: 22px;
+    color: #ffffff;
+    position: relative;
+    top: 16px;
+    left: 10px;
 }
 #contact h4{
 	color: white;
